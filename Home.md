@@ -1,0 +1,28 @@
+ErlEf Summer of Codce
+
+The Erlang Ecosystem Foundation participates in Google Summer of Code (GSoC). ErlEf is a great place to spend a summer learning, coding, participating and contributing in Erlang, Elixir, LFE, and other technologies based on the BEAM. We are an exciting open source foundation with a vibrant community of projects, and we look forward to your application and your project ideas!
+
+In this page, we will list projects (alphabetically) that are participating in the GSOC. Click on the project below to see all proposals/ideas related to that project:
+
+
+# Current Year
+
+ErlEf is planning to participate in GSoC 2020. Please stay tuned before the official announcement (Q1'2020).
+
+## Project Ideas
+
+If you are a project maintainer and consider mentoring during the GSoC 2020 cycle, please, submit your ideas below:
+
+### Building and Packaging Working Group
+
+### Documentation
+
+### Embedded Systems
+
+### Language Interoperability
+
+### Marketing
+
+### Observability
+
+### Security
