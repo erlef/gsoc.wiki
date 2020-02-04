@@ -5,6 +5,10 @@ The Erlang Ecosystem Foundation participates in Google Summer of Code (GSoC). Er
 In this page, we will list projects (alphabetically) that are participating in the GSOC. Click on the project below to see all proposals/ideas related to that project:
 
 
+# Communication
+
+Please reach out to us on the [ErlEF Summer of Code](https://groups.google.com/forum/#!forum/gsoc-erlef) mailing list .
+
 # Current Year
 
 ErlEf is planning to participate in GSoC 2020. Please stay tuned before the official announcement (Q1'2020).
