@@ -7,6 +7,8 @@ In this page, we will list projects (alphabetically) that are participating in t
 
 Please reach out to us on the [ErlEF Summer of Code](https://groups.google.com/forum/#!forum/gsoc-erlef) mailing list .
 
+**Project maintainers:** if you can't edit the WIKI, please open a ticket with your proposal(s) or send them on the mailing-list/
+
 # Current Year
 
 ErlEf is planning to participate in GSoC 2020. Please stay tuned before the official announcement (Q1'2020).
