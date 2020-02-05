@@ -15,7 +15,7 @@ ErlEf is planning to participate in GSoC 2020. Please stay tuned before the offi
 
 If you are a project maintainer and consider mentoring during the GSoC 2020 cycle, please add your projects and list of ideas below:
 
-  * [Elixir proposals](Project:-Elixir) - Elixir is a dynamic, functional language designed for building scalable and maintainable applications that runs on top of the Erlang VM.
+  * [Elixir proposals](https://github.com/erlef/gsoc/wiki/Project:-Elixir) - Elixir is a dynamic, functional language designed for building scalable and maintainable applications that runs on top of the Erlang VM.
 
 ### Barrel (https://barrel-db.org)
 
