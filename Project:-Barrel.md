@@ -1,7 +1,7 @@
 * Website: https://barrel-db.org
 * Possible mentors: Benoit Chesneau 
 
-### Barrel (https://barrel-db.org)
+Barrel, written in Erlang, brings version control to your data and simplify the development of distributed and modern application such as a conversational platform or blockchain.
 
 ### # Idea 1: Handle replication using the Yggdrasil Network
 
