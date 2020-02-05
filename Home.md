@@ -1,4 +1,4 @@
-ErlEf Summer of Codce
+ErlEf Summer of Code
 
 The Erlang Ecosystem Foundation participates in [Google Summer of Code (GSoC)](https://summerofcode.withgoogle.com). ErlEf is a great place to spend a summer learning, coding, participating and contributing in Erlang, Elixir, LFE, and other technologies based on the BEAM. We are an exciting open source foundation with a vibrant community of projects, and we look forward to your application and your project ideas!
 
@@ -20,7 +20,7 @@ If you are a project maintainer and consider mentoring during the GSoC 2020 cycl
 Add your project ideas below:
 
 
-### Barrel
+### Barrel (https://barrel-db.org)
 
 *Handle replication using the Yggdrasil Network*
 
