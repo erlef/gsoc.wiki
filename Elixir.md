@@ -1,3 +1,5 @@
+Ideas are listed in no particular order.
+
 ### Idea #1: Two-Factor Authentication for Hex
 
 Implement Two-Factor Authentication for package publishing in Hex.pm.
