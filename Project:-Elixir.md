@@ -1,3 +1,6 @@
+* Website: https://elixir-lang.org
+* Source code: https://github.com/elixir-lang/elixir
+
 Ideas are listed in no particular order.
 
 ### Idea #1: Two-Factor Authentication for Hex
