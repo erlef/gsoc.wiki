@@ -3,6 +3,8 @@
 
 Barrel, written in Erlang, brings version control to your data and simplify the development of distributed and modern application such as a conversational platform or blockchain.
 
+Additional ideas by students are welcome!
+
 ### # Idea 1: Handle replication using the Yggdrasil Network
 
 * Description: Barrel use [erlang-libp2p](https://github.com/helium/erlang-libp2p) and HTTP to handle the replication in a P2P manner. The idea is to add the support of the Yggdrasil network to handle End-to-end encrypted IPv6 networking.
