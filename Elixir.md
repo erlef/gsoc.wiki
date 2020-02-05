@@ -32,9 +32,9 @@ Other languages may be added. Implementing lexers is relatively time-intensive, 
 
 Expected results:
 
-  * Be able to use ExDoc to document projects written in other BEAM languages (e.g. Erlang and LFE). This is now possible as the BEAM provides a standard documentation chunk where language compilers can dump documentation information
+  * Be able to use ExDoc to document projects written in other BEAM languages. This is now possible as the BEAM provides a standard documentation chunk where language compilers can dump documentation information
   * Make it easy to document projects that deal with the web, by supporting syntax highlighting of the following languages: HTML, Javascript, CSS, HTML+EEx
 
 Knowledge prerequisites: Elixir
 
-Mentors: Tiago Barroso (primary mentor), José Valim (backup mentor)
+Mentors: Tiago Barroso, José Valim
