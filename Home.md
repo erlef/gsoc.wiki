@@ -18,4 +18,5 @@ ErlEf is planning to participate in GSoC 2020. Please stay tuned before the offi
 If you are a project maintainer and consider mentoring during the GSoC 2020 cycle, please add your projects and list of ideas below:
 
   * [Elixir proposals](https://github.com/erlef/gsoc/wiki/Project:-Elixir) - Elixir is a dynamic, functional language designed for building scalable and maintainable applications that runs on top of the Erlang VM.
-  * [Barrel proposals](https://github.com/erlef/gsoc/wiki/Project:-Barrel) - Barrel, written in Erlang, brings version control to your data and simplify the development of distributed and modern application such as a conversational platform or blockchain. 
+  * [Barrel proposals](https://github.com/erlef/gsoc/wiki/Project:-Barrel) - Barrel, written in Erlang, brings version control to your data and simplify the development of distributed and modern application such as a conversational platform or blockchain.
+  * [AntidoteDB proposals](https://github.com/erlef/gsoc/wiki/Project:-AntidoteDB) - AntidoteDB is a highly-available and scalable geo-replicated datastore. Its data model are conflict-free replicated datatypes (CRDTs) that can be accessed in a transactional causally consistent way. Antidote is an open-source project that has evolved from the European research projects Syncfree and Lightkone.
