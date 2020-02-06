@@ -1,4 +1,4 @@
-* Website: https://github.com/riak-core-lite
+* Website: https://riak-core-lite.github.io/
 * Mentors: Mariano Guerra, Annette Bieniusa, Albert Schimpf
 
 Erlang and Elixir are known as powerful languages for building large-scale distributed applications.
