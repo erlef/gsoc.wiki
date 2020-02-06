@@ -6,7 +6,7 @@ It is an extraction of the essence of the RiakKV's core and provides an up-to-da
 
 Mentors: Mariano Guerra, Annette Bieniusa, Albert Schimpf
 
-Idea 1: Implementation of a Dynamo-style KV-Store
+### # Idea 1: Implementation of a Dynamo-style KV-Store
 
 Design and implement a reference implementation of a key-value store on top of riak_core_lite.
 You can follow Mariano's [riak_core_tutorials](https://marianoguerra.github.io/riak-core-tutorial/) as a starting point.
@@ -14,7 +14,7 @@ You can follow Mariano's [riak_core_tutorials](https://marianoguerra.github.io/r
 Knowledge prerequisites: Basic knowledge in Erlang or Elixir.
 
 
-Idea 2: Testing
+### # Idea 2: Testing
 
 Design and implement a test harness for riak_core_lite.
 
