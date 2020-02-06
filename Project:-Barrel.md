@@ -17,7 +17,7 @@ Additional ideas by students are welcome!
 * Recommended Skills: Erlang, RocksDB
 * Mentor: Benoît Chesneau
 
-### # Idea 2: Native Erlang Storage
+### # Idea 3: Native Erlang Storage
 
 * Description:  Barrel uses RocksDB written in C++ as its storage layer. This could be difficult sometimes to use barrel in embedded world due to platform compatibility issues or limited resources. The idea is to provide a pluggable native storage based for example on Leveled a pure K/V database in erlang to replace it. 
 * Recommended Skills: Erlang,
