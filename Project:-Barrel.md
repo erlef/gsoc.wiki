@@ -1,4 +1,5 @@
 * Website: https://barrel-db.org
+* Source code: https://gitlab.com/barrel-db
 * Possible mentors: Benoit Chesneau 
 
 Barrel, written in Erlang, brings version control to your data and simplify the development of distributed and modern application such as a conversational platform or blockchain.
