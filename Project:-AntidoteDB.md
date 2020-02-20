@@ -1,4 +1,5 @@
 * Website: https://www.antidotedb.eu/
+* Source code: https://github.com/antidotedb
 * Possible Mentors: Annette Bieniusa
 
 AntidoteDB is a highly-available and scalable geo-replicated datastore. Its data model are conflict-free replicated datatypes (CRDTs) that can be accessed in a transactional causally consistent way. Antidote is an open-source project that has evolved from the European research projects Syncfree and Lightkone.
