@@ -20,4 +20,5 @@ If you are a project maintainer and consider mentoring during the GSoC 2020 cycl
   * [Barrel ideas](https://github.com/erlef/gsoc/wiki/Project:-Barrel) - Barrel, written in Erlang, brings version control to your data and simplify the development of distributed and modern application such as a conversational platform or blockchain.
   * [Elixir ideas](https://github.com/erlef/gsoc/wiki/Project:-Elixir) - Elixir is a dynamic, functional language designed for building scalable and maintainable applications that runs on top of the Erlang VM.
   * [Rebar3 ideas](https://github.com/erlef/gsoc/wiki/Project:-Rebar3) - Rebar3 is the standard build tool within the Erlang community and other languages on the BEAM VM. It essentially bundles all of the other tools shipping with Erlang and makes them all work under a unified project structure.
-  * [riak_core_lite ideas](https://github.com/erlef/gsoc/wiki/Project:-riak_core_lite) riak_core_lite is a well known Framework for Elastic Distributed Applications.
+  * [riak_core_lite ideas](https://github.com/erlef/gsoc/wiki/Project:-riak_core_lite) - riak_core_lite is a well known Framework for Elastic Distributed Applications.
+  * [Miscellaneous ideas](https://github.com/erlef/gsoc/wiki/Misc) - This page includes miscellaneous ideas about new exciting projects that can be built on top of the Erlang Ecosystem.
