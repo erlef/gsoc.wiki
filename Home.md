@@ -16,6 +16,7 @@ ErlEf has been accepted to participate in GSoC 2020! See [GSoC website for the o
 
 If you are a project maintainer and consider mentoring during the GSoC 2020 cycle, please add your projects and list of ideas below:
 
+  * [Absinthe ideas](https://github.com/erlef/gsoc/wiki/Project:-Absinthe) - The GraphQL toolkit for Elixir
   * [AntidoteDB ideas](https://github.com/erlef/gsoc/wiki/Project:-AntidoteDB) - AntidoteDB is a highly-available and scalable geo-replicated datastore. Its data model are conflict-free replicated datatypes (CRDTs) that can be accessed in a transactional causally consistent way. Antidote is an open-source project that has evolved from the European research projects Syncfree and Lightkone.
   * [Barrel ideas](https://github.com/erlef/gsoc/wiki/Project:-Barrel) - Barrel, written in Erlang, brings version control to your data and simplify the development of distributed and modern application such as a conversational platform or blockchain.
   * [Broadway ideas](https://github.com/erlef/gsoc/wiki/Project:-Broadway) - Broadway is concurrent and multi-stage data ingestion and data processing built with Elixir
