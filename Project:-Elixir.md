@@ -32,6 +32,6 @@ Other languages may be added. Implementing lexers is relatively time-intensive, 
 
 **Expected results:** Implement new Makeup lexers for different languages.
 
-**Knowledge prerequisites:** Elixir. Familiarity with [the NimbleParsec library](github.com/dashbitco/nimble_parsec/) is helpful, but developers can also get comfortable with it when coding starts. Very basic knowledge of the languages the lexers will be implemented for is also welcome. 
+**Knowledge prerequisites:** Elixir. Familiarity with [the NimbleParsec library](https://github.com/dashbitco/nimble_parsec/) is helpful, but developers can also get comfortable with it when coding starts. Very basic knowledge of the languages the lexers will be implemented for is also welcome. 
 
 Mentors: Tiago Barroso, José Valim
