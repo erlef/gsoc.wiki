@@ -10,7 +10,6 @@ Please reach out to us on the [ErlEF Summer of Code](https://groups.google.com/f
 
 # Current Year
 
-ErlEf has been accepted to participate in GSoC 2020! See [GSoC website for the official timeline](https://summerofcode.withgoogle.com/).
 
 ## 2021 Project Ideas
 
@@ -18,7 +17,7 @@ TBD
 
 ## 2020 Project Ideas
 
-If you are a project maintainer and consider mentoring during the GSoC 2020 cycle, please add your projects and list of ideas below:
+ErlEf participated to GSoC 2020! Projects and list of ideas were:
 
   * [Absinthe ideas](https://github.com/erlef/gsoc/wiki/Project:-Absinthe) - The GraphQL toolkit for Elixir
   * [AntidoteDB ideas](https://github.com/erlef/gsoc/wiki/Project:-AntidoteDB) - AntidoteDB is a highly-available and scalable geo-replicated datastore. Its data model are conflict-free replicated datatypes (CRDTs) that can be accessed in a transactional causally consistent way. Antidote is an open-source project that has evolved from the European research projects Syncfree and Lightkone.
