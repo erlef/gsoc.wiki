@@ -30,4 +30,18 @@ Erlang
 #### Possible Mentors
 
 * Fred Hebert
-* Tristan Sloughter
+* Pablo Costas Sánchez
+
+### Idea 2: Rebar3 Dependency Reduction
+
+#### Description
+
+In an attempt to bring ourselves closer to  being an official build tool included with the Erlang programming language, one of the starting steps is to find out how we can reduce the number of dependencies required for the tool. This task will require doing careful surgery on rebar3, a tool with a strong commitment to backwards compatibility with thousands of users.
+
+#### Recommended Skills
+Erlang
+
+#### Possible Mentors
+
+* Fred Hebert
+* Pablo Costas Sánchez
