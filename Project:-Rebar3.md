@@ -15,6 +15,18 @@ Erlang
 
 #### Possible Mentors
 
-* Fred Hebert
-* Bryan Paxton
-* Pablo Costas Sánchez
+* Fred Hebert (@ferd)
+* Bryan Paxton (@starbelly
+* Pablo Costas Sánchez (@pablocostass)
+
+### Expected outcome
+
+A version of rebar3 with a reduced number of dependencies required to build and use the tool.
+
+### Expected size
+
+175 hours
+
+### Difficulty rating
+
+Medium
