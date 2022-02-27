@@ -28,9 +28,24 @@ are called from Erlang and dive into the runtime behavior of the Beam.
 
 ### Mentor(s)
 
-Marc Worrell @mworrell
-Maas-Maarten Zeeman @mmzeeman
-With help from Arjan Scherpenisse @arjan
+Marc Worrell  @mworrell
+
+Maas-Maarten Zeeman  @mmzeeman
+
+With help from Arjan Scherpenisse  @arjan
+
+
+### Expected outcome
+
+An extension to Zotonic that makes it possible to use Elixir OTP applications as modules and sites.
+
+### Expected Size
+
+350 hours (but it should not take that long, it's somewhat closer to [280 hours](https://github.com/erlef/gsoc/issues/2#issuecomment-1050745160))
+
+### Difficulty rating
+
+Medium
 
 ### Project URL(s)
 
